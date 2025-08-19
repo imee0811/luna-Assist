@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNA</title>
+    <script>
+      function startLuna() {
+          fetch("http://127.0.0.1:5000/start-luna", {
+              method: "POST"
+          })
+          .then(response => response.json())
+          .then(data => console.log(data.message))
+          .catch(error => console.error("Error:", error));
+      }
+  </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <style>
+        body{
+             
+         font-family: "Poppins", serif;
+        font-weight: 100px;
+        font-style: normal;
+        background-color: rgba(167, 239, 245, 0.796);
+              }
+
+     .heading {
+        font-size:550%;
+        text-align: center;
+        margin-top: 5%;
+        display:block;
+     }
+     
+     .nav-bar
+     {
+        background-color: rgb(216, 219, 219);
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    box-shadow: rgba(18, 17, 17, 0.15) 0px 15px 25px, rgba(29, 1, 1, 0.05) 0px 5px 10px;
+      }
+
+      .nav-links
+      {
+    display: flex;
+    column-gap: 28px;
+    margin-left: 54%;
+      }
+      .nav-links a
+      {
+    
+    text-decoration: none;
+    color: #141414;
+    width: 150px;
+    padding: 3px;
+    
+  
+       }
+       .nav-links a:hover{
+    text-decoration:underline;
+    color: #111111;
+     }
+     @media only screen and (max-width: 500px) 
+     {
+        .nav-links{
+            display: none;
+        }
+        .heading{
+            font-size: 400%;
+        }
+     }
+img{
+    height: 50px;
+    width: 100px;
+    border-radius: 40px;
+    }
+   body {
+  font-size: 15px;
+}
+
+.gn {
+  position: relative;
+  margin: 5% auto;
+  background-color: #0e0c0c;
+  border-radius: 50%;
+  width: 9em;
+  height: 9em;
+}
+
+ :before,
+ :after {
+  content: '';
+  position: absolute;
+  background-color: #fff;
+}
+
+.gn:after {
+  top: 30%;
+  left: 43%;
+  height: 15%;
+  width: 14%;
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+}
+
+.gn:before {
+  top: 40%;
+  left: 43%;
+  height: 15%;
+  width: 14%;
+  border-bottom-left-radius: 50%;
+  border-bottom-right-radius: 50%;
+}
+
+.mc {
+  position: absolute;
+  top: 50%;
+  left: 37%;
+  height: 24%;
+  width: 26.5%;
+  overflow: hidden;
+}
+
+.mc:before {
+  bottom: 50%;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 0.5em solid #fff;
+  background: none;
+}
+
+.mc:after {
+  top: 50%;
+  left: 40%;
+  width: 20%;
+  height: 25%;
+}
+
+     </style>
+</head>
+
+   <body>
+    <nav class="nav-bar">
+        <a href="moon.html"><img src="image2.jpeg" alt=""></a>
+
+        <div class="nav-links">
+            <p class="nav-bar link"><a href="">How it Works</a></p>
+            <p class="nav-bar link"><a href="">Help & Support</a></p>
+            <p class="nav-bar link"><a href="">About Luna</a></p>
+
+        </div>
+
+    </nav>
+    <h1 class="heading">LUNA ASSIST</h1>
+    <div class="gn" onclick="startLuna()">
+      <div class="mc" id="micro" onclick="glow()"></div>
+      <div class="textbox">
+        
+      </div>
+  </div>
+   
+</body>
+</html>
